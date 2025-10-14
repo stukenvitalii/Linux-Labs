@@ -28,10 +28,11 @@ void processFunction(int local_int) // повторяющийся процесс
 {
     parentStart = (float)clock();
 
+    time_t childSeconds = time (NULL);
+    struct tm* childTime = localtime (&childSeconds);
+
     int childStatus;
     float childStart;
-    time_t childSeconds = time (NULL);
-    struct tm* childTime = localtime (&childSeconds); // время начала работы родителя
 
     pid_t childPID = fork(); // потомок
 
