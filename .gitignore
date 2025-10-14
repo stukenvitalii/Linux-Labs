@@ -1,0 +1,57 @@
+# Compiled executables (exclude all files without extensions in lab directories)
+lab*/[!.]*
+!lab*/*.cpp
+!lab*/*.txt
+!lab*/*.c
+!lab*/*.h
+!lab*/*.hpp
+!lab*/*.md
+
+# Object files
+*.o
+*.obj
+*.ko
+*.elf
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.a
+*.lib
+
+# Executables (general patterns)
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+
+# Core dumps
+core
+core.*
+
+# Build directories
+build/
+dist/
+bin/
+obj/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
+.DS_Store
