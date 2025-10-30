@@ -65,7 +65,7 @@ int main(int argc, char *argv[]) {
     c = fgets(ch, 80, fp);
 
     while(c) {
-        write(fildes[1], ch, strlen(ch) - 1); // запись данных в канал
+        write(fildes[1], ch, strlen(ch) -1 ); // запись данных в канал
         c = fgets(ch, 80, fp);
     }
     cout << "---------- PARENT PROCESS ENDS WRITING DATA TO THE PIPE ----------\n";
